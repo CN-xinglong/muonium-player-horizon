@@ -1,0 +1,22 @@
+{
+  "muonium_horizon.setting.hud": "显示 HUD",
+  "muonium_horizon.setting.hud.tooltip": "在 HUD 上绘制紧凑的正在播放面板和歌词行。",
+  "muonium_horizon.setting.hud_corner": "HUD 位置",
+  "muonium_horizon.setting.hud_corner.tooltip": "紧凑播放面板所在的屏幕角落。",
+  "muonium_horizon.corner.top_left": "左上",
+  "muonium_horizon.corner.top_right": "右上",
+  "muonium_horizon.corner.bottom_left": "左下",
+  "muonium_horizon.corner.bottom_right": "右下",
+  "muonium_horizon.setting.volume": "音量",
+  "muonium_horizon.setting.volume.tooltip": "播放器自身音频的音量，从静音到最大。",
+  "muonium_horizon.setting.show_lyrics": "显示歌词",
+  "muonium_horizon.setting.show_lyrics.tooltip": "在 HUD 和播放器界面显示当前歌词行。",
+  "muonium_horizon.setting.pause_vanilla_music": "暂停原版音乐",
+  "muonium_horizon.setting.pause_vanilla_music.tooltip": "播放器活动时暂停游戏自带的音乐。",
+  "muonium_horizon.key.category": "Muonium Player",
+  "muonium_horizon.key.open": "打开音乐播放器",
+  "muonium_horizon.key.toggle": "播放 / 暂停",
+  "muonium_horizon.key.next": "下一首",
+  "muonium_horizon.key.prev": "上一首",
+  "muonium_horizon.key.hud": "切换音乐 HUD"
+}

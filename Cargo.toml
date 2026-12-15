@@ -1,0 +1,22 @@
+[package]
+name = "mod-muonium-horizon"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .horizon/sdk/ by a `cargo horizon-mod`
+# command or supplied by the launcher during a native build.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+# Decodes MP3, FLAC, OGG/Vorbis and WAV in pure Rust. 0.6 is a different
+# major line from the 0.5 the game pins, so the launcher lets the mod own it.
+symphonia = { version = "0.6", features = ["mp3"] }
+# Decodes PNG and JPEG cover art.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+# The game's pinned num-traits 0.2.19 depends on autocfg 1.5.1; the launcher
+# requires packages shared with the game to keep the game's locked identities.
+autocfg = "=1.5.1"
+
+[package.metadata.horizon]
+sdk = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"

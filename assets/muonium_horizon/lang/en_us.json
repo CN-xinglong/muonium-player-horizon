@@ -1,0 +1,22 @@
+{
+  "muonium_horizon.setting.hud": "Show HUD",
+  "muonium_horizon.setting.hud.tooltip": "Draw the compact now-playing box and the lyric line on the HUD.",
+  "muonium_horizon.setting.hud_corner": "HUD corner",
+  "muonium_horizon.setting.hud_corner.tooltip": "Where the compact now-playing box sits.",
+  "muonium_horizon.corner.top_left": "Top left",
+  "muonium_horizon.corner.top_right": "Top right",
+  "muonium_horizon.corner.bottom_left": "Bottom left",
+  "muonium_horizon.corner.bottom_right": "Bottom right",
+  "muonium_horizon.setting.volume": "Volume",
+  "muonium_horizon.setting.volume.tooltip": "Volume of the player's own audio, from silent to full.",
+  "muonium_horizon.setting.show_lyrics": "Show lyrics",
+  "muonium_horizon.setting.show_lyrics.tooltip": "Show the current lyric line on the HUD and in the player screen.",
+  "muonium_horizon.setting.pause_vanilla_music": "Pause vanilla music",
+  "muonium_horizon.setting.pause_vanilla_music.tooltip": "Pause the game's own music while the player is active.",
+  "muonium_horizon.key.category": "Muonium Player",
+  "muonium_horizon.key.open": "Open music player",
+  "muonium_horizon.key.toggle": "Play / pause",
+  "muonium_horizon.key.next": "Next track",
+  "muonium_horizon.key.prev": "Previous track",
+  "muonium_horizon.key.hud": "Toggle music HUD"
+}
